@@ -2,3 +2,4 @@
 - 在capacitor ios项目中，当代码修改完成，首先需要运行`npm run build` 然后运行`npx cap run ios --target=你的模拟器UDID或名字`
 - 还可以使用实时加载的方式，但对于部分原生的生效，需要重启。`nnpx cap run ios -l --target=254FCCA8-A5C1-4582-8561-7C16C9CA21B1`
     - 当发现未生效时候，只需要ctrl c 取消运行，然后重新运行命令即可，无需npm run build  
+- 查看模拟器可用设备，可以用`xcrun simctl list devices`
